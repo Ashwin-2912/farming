@@ -52,7 +52,7 @@ const AppShell = () => {
           <div className="top-actions">
             <TopBarNotifications notifications={notifications} />
             <div className="profile-chip" onClick={() => navigate('/dashboard/user')} role="presentation">
-              <span className="avatar">{user?.name?.[0]?.toUpperCase()}</span>
+              <span className="avatar">👤</span>
               <div>
                 <strong>{user?.name}</strong>
                 <small>{user?.role}</small>
